@@ -41,11 +41,11 @@
 <header>
   <div class="eyebrow">NAN INTERCOM</div>
   <h1>Kebijakan Privasi</h1>
-  <div class="date">Terakhir diperbarui: 23 Desember 2026</div>
+  <div class="date">Terakhir diperbarui: 26 Desember 2026</div>
   <div class="lang"><a href="./index.html">Read in English &rarr;</a></div>
 </header>
 
-<p class="lede">NAN INTERCOM adalah intercom helm sepeda motor untuk Android. Aplikasi ini
+<p class="lede">NAN INTERCOM adalah intercom helm sepeda motor untuk Android dan iPhone. Aplikasi ini
 tidak mengumpulkan apa pun, tidak mengirim apa pun kepada kami, dan tidak punya
 server. Suara Anda berjalan langsung antar HP dalam grup Anda sendiri, lewat
 Wi-Fi Anda sendiri.</p>
@@ -60,16 +60,39 @@ Wi-Fi Anda sendiri.</p>
 </ul>
 
 <h2>Yang tersimpan di HP Anda</h2>
-<p>Aplikasi menyimpan beberapa preferensi di perangkat itu sendiri, dalam penyimpanan privat aplikasi milik Android:</p>
+<p>Aplikasi menyimpan beberapa preferensi di perangkat itu sendiri, dalam penyimpanan privat aplikasi:</p>
 <ul>
-  <li>nama pengendara yang Anda pilih (bawaan: model HP Anda);</li>
+  <li>nama pengendara yang Anda pilih (bawaan: model HP Anda di Android, "iPhone" dan sebuah angka di iPhone);</li>
   <li>nilai penyetelan audio (filter angin, noise gate, buffer, penguatan mikrofon);</li>
   <li>volume pemutaran per pengendara yang Anda atur;</li>
   <li>metode koneksi dan tema yang Anda pilih.</li>
 </ul>
-<p>Data ini tidak pernah meninggalkan HP. Menghapus aplikasi menghapus semuanya.</p>
+<p>Selain nama pengendara, yang terlihat oleh pengendara lain selama sesi, preferensi ini
+tidak pernah meninggalkan HP. Menghapus aplikasi menghapus semuanya.</p>
+<p>Di iPhone, jika Anda menjadi host dengan Hotspot Pribadi, kata sandi hotspot yang Anda
+ketik disimpan di Keychain iOS supaya tidak perlu diketik lagi. Kata sandi itu keluar dari
+HP hanya di dalam kode QR yang Anda tunjukkan ke pengendara lain. iOS dapat tetap menyimpan
+isi Keychain setelah aplikasi dihapus; untuk menggantinya, mulai sekali sebagai host dengan
+kata sandi lain sebelum menghapus aplikasi.</p>
 
-<h2>Izin, dan alasan masing-masing dibutuhkan</h2>
+<h2>Izin di iPhone</h2>
+<table>
+  <thead><tr><th>Izin</th><th>Untuk apa</th></tr></thead>
+  <tbody>
+    <tr><td>Mikrofon</td>
+        <td>Menangkap suara Anda dan mengirimkannya ke pengendara lain. Audio diproses di memori lalu dibuang. Tidak pernah direkam atau disimpan.</td></tr>
+    <tr><td>Jaringan Lokal</td>
+        <td>Menemukan HP lain di Wi-Fi Anda dan bertukar suara dengannya. Aplikasi tidak menghubungi server mana pun.</td></tr>
+    <tr><td>Kamera</td>
+        <td>Hanya untuk memindai kode QR HP host. Tidak ada gambar yang disimpan atau dikirim ke mana pun.</td></tr>
+    <tr><td>Bergabung ke Wi-Fi</td>
+        <td>Setelah Anda memindai kode QR host, iOS meminta konfirmasi Anda sebelum HP bergabung ke jaringan itu. iOS mengingat jaringan tersebut sampai Anda melupakannya di Pengaturan atau menghapus aplikasi.</td></tr>
+    <tr><td>Audio latar belakang</td>
+        <td>Menjaga suara tetap berjalan saat layar terkunci, hanya selama sesi yang Anda mulai.</td></tr>
+  </tbody>
+</table>
+
+<h2>Izin di Android</h2>
 <table>
   <thead><tr><th>Izin</th><th>Untuk apa</th></tr></thead>
   <tbody>
@@ -93,7 +116,7 @@ Wi-Fi Anda sendiri.</p>
 </table>
 
 <h2>Yang dilihat pengendara lain</h2>
-<p>Ada dua hal yang keluar dari HP Anda selama sesi berlangsung, dan keduanya hanya
+<p>Ada tiga hal yang keluar dari HP Anda selama sesi berlangsung, dan ketiganya hanya
 menuju HP lain dalam grup Anda sendiri &mdash; tidak pernah ke kami, tidak pernah ke
 siapa pun:</p>
 <ul>
@@ -101,14 +124,16 @@ siapa pun:</p>
       mentah langsung ke HP lain. Tidak melewati server mana pun dan tidak pernah
       ditulis ke penyimpanan. Begitu sesi dihentikan, tidak ada yang tersisa.</li>
   <li><strong>Nama pengendara Anda.</strong> Supaya yang lain tahu siapa yang bicara.
-      Isinya apa pun yang Anda ketik di Setelan, dan bawaannya adalah model HP Anda.
+      Isinya apa pun yang Anda ketik di Setelan, dan bawaannya seperti dijelaskan di atas.
       Pilih sesuka Anda &mdash; tidak pernah dicocokkan dengan identitas asli.</li>
+  <li><strong>Level baterai Anda.</strong> Supaya grup tahu HP siapa yang hampir habis.</li>
 </ul>
-<p>Keduanya hanya disimpan di memori selama sesi berlangsung. Tidak ada yang disimpan
-oleh HP Anda maupun HP yang menerimanya.</p>
+<p>Ketiganya hanya disimpan di memori selama sesi berlangsung. Tidak ada yang direkam
+oleh HP Anda maupun HP yang menerimanya. Jika Anda mengubah volume seorang pengendara,
+HP Anda mengingat nama pengendara itu bersama volumenya.</p>
 <p>Audio tidak dienkripsi oleh aplikasi itu sendiri. Pengamanannya mengikuti jaringan
-Wi-Fi yang Anda pakai: di jaringan berkata sandi atau di hotspot bawaan aplikasi, itu
-berarti WPA2. Di Wi-Fi terbuka, anggaplah seperti percakapan biasa yang bisa terdengar
+Wi-Fi yang Anda pakai: di jaringan berkata sandi atau di hotspot sebuah HP, itu
+biasanya berarti WPA2 atau WPA3. Di Wi-Fi terbuka, anggaplah seperti percakapan biasa yang bisa terdengar
 orang lain.</p>
 
 <h2>Anak-anak</h2>
